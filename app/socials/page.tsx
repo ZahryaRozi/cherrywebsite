@@ -6,7 +6,7 @@ import NowPlaying from '../components/socials/NowPlaying';
 export const revalidate = 30;
 
 export default async function SocialsPage() {
-  const databaseUrl = process.env.DATABASE_POSTGRES_URL;
+  const databaseUrl = process.env.DATABASE_URL;
 
   if (!databaseUrl) {
     return (
@@ -41,7 +41,7 @@ export default async function SocialsPage() {
     },
     {
       name: 'Instagram',
-      url: 'https://www.instagram.com/zahryarozi',
+      url: 'https://www.instagram.com/tetoptimist.2619',
       color: 'text-tertiary',
       desc: 'Photos & stuff. You can see the stuff I repost too',
       image:
