@@ -150,7 +150,7 @@ export default function Sidebar() {
         <div className="bg-white/5 rounded-2xl p-5 border border-white/5">
           <audio 
             ref={audioRef}
-            src="/resources/Main/Audio/trish.mp3" 
+            src="/resources/Main/Audio/L-O-V-E.mp3" 
             preload="metadata"
             onTimeUpdate={() => {
               if (audioRef.current) {
@@ -167,10 +167,10 @@ export default function Sidebar() {
           />
           
           <div className="flex gap-4 mb-5">
-            <img src="https://t2.genius.com/unsafe/344x344/https%3A%2F%2Fimages.genius.com%2F0a76c125847eb6030828addd597c651f.1000x1000x1.png" alt="Album" className="w-16 h-16 rounded-xl object-cover" />
+            <img src="https://images.genius.com/2ee74648ca0ff95fc24f0d74f369e96b.1000x1000x1.png" alt="Album" className="w-16 h-16 rounded-xl object-cover" />
             <div className="flex flex-col justify-center">
-              <h4 className="text-primary font-bold text-sm">TRISH! (Preview)</h4>
-              <p className="text-zinc-500 text-xs font-body">ISSBROKIE</p>
+              <h4 className="text-primary font-bold text-sm">L-O-V-E (Preview)</h4>
+              <p className="text-zinc-500 text-xs font-body">Yazida</p>
             </div>
           </div>
 
