@@ -1,5 +1,21 @@
 export const BLOG_POSTS = [
   {
+    id: 5,
+    title: "⋆⁺ It's that time of the Year ⁺₊❅.",
+    date: "December 1, 2026",
+    content: `
+    <em class="pos">Ohhh Jingle bells, jingle bells, jingle all the way!</em> (Pretend I continue singing)
+    <span class="emoticons">♪⁽⁽٩( ᐖ )۶⁾⁾   ₍₍٩( ᐛ )۶₎₎♪</span>
+    <em class="time">The month</em> that sparks the beginning of the end of the year. <em class="time">December</em>. Ohh how time flows by in an instant! I mean, <em class="time">yesterday felt like August</em>, but it really wasn't!! <em class="rlcontent">So much stuff happens</em> in what seems to be <em class="time">a lot of time</em>, but in reality, it's just a blink of an eye. <em class="time">The year</em> is almost over, and I feel like <em class="neg">I haven't done much</em>, even if I really have, compared to the last. I wonder what destiny has in store for me and all of us..?
+    <span class="emoticons">(°、。)</span>
+    <em class="pos">I'm looking forward</em> to this month tho! There is something about how the air feels... I don't know, it may just be me... Oh! regarding that, my city reached it <em class="neg">highest temperature</em> like, <em class="time">3 days ago</em>, which was definitely felt by all of us here. I mean, <em class="rlcontent">why go to vacation when you can just stay home and feel like you're on vacation?</em> <em class="time">The weather</em> is so hot, I feel like I'm in a desert!
+    <span class="emoticons"> (⸝⸝𖦹﹏𖦹⸝⸝) </span> 
+    But, <em class="time">the weather</em> is finally starting to cool down, and I feel like I can finally breathe again! Which means, <em class="rlcontent">going out to do stuff and take pics</em>! I really want to take some more pics, since I've been pretty lazy on that the last <em class="time">couple months</em>. I mean, my phone basically reminded me of that, since just recently I accidentally took a faded-memory-ish photo of my christmas tree that looks <em class="pos">sick af</em>.
+    <span class="emoticons">٩(⸝⸝ᵕᴗᵕ⸝⸝)و*̣̩⋆̩*</span>
+    But hey, I'm starting to babble, so let's just enjoy this <em class="time">month</em> and definitely not wait anxiously while your self-bought gifts arrive at your house (NOT based on irl events). Merry Chris- I mean, <em class="pos">Merry December...?</em> everyone!! 
+    `
+  },
+  {
     id: 4,
     title: "Say hello to CherryWebsite v3!!",
     date: "April 7, 2026",

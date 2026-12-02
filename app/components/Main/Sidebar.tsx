@@ -349,6 +349,27 @@ export default function Sidebar() {
       <div className="rounded-[2rem] overflow-hidden border border-white/10 shadow-lg">
         <img src="/resources/Main/images/Sidebar/ITriedToUseTheLinkButRedditWouldntLetMe.png" alt="TetoImages" className="w-full h-auto" />
       </div>
+
+      {/* 17. Salsa is such a vibe */}
+      <Card className="bg-primary/5 border-primary/10">
+        <div className="space-y-6 text-sm italic text-zinc-300 font-body leading-relaxed">
+          <p>"You know, Salsa is one of those music genres that seem so simple but just makes ya wanna move your body to the rhythm. It's almost hypnotic!"</p><p>(This obviously has nothing to do with me writing this during December, the most salsa-filled month of the year)</p>
+          <p className="text-secondary not-italic font-bold text-[10px] uppercase tracking-tighter">— Zahrya Rozi</p>
+        </div>
+      </Card>
+
+      {/* 18.Get Piterest-ed */}
+      <div className="bg-surface-bright border border-white/10 rounded-[2rem] shadow-lg overflow-hidden group">
+        <img src="https://pbs.twimg.com/media/HI4L3fjWQAALcM7?format=jpg" alt="MeAt3AM" className="w-full object-cover group-hover:scale-105 transition-transform duration-700" />
+        <div className="px-6 py-5 border-t border-white/5">
+          <p className="text-[10px] text-zinc-400 font-bold">Credits to <a href="https://x.com/abstractsama/status/2057597305776431255/photo/1" target="_blank" className="text-secondary hover:underline">@abstractsama</a></p>
+        </div>
+      </div>
+
+      {/* 19. My own KITTYYYYYY*/}
+      <div className="rounded-[2rem] overflow-hidden border border-white/10 shadow-lg">
+        <img src="./resources/Main/images/Sidebar/EbonyImage.jpg" alt="TetoImages" className="w-full h-auto" />
+      </div>
     </div>
   );
 }
