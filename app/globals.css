@@ -199,10 +199,10 @@ input[type='range']::-moz-range-thumb {
 
 @keyframes cardBeatGlow {
   0%, 100% {
-    opacity: 0.2;
+    opacity: 0.1;
   }
   45% {
-    opacity: 0.5;
+    opacity: 0.4;
   }
 }
 

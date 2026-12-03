@@ -79,16 +79,25 @@ export default function MusicAura({
       });
     };
 
-    const render = () => {
+    let animationFrameId: number;
+    let previousFrameTime: number | null = null;
+    const render = (time: number) => {
+      const frameScale = previousFrameTime === null
+        ? 1
+        : Math.min((time - previousFrameTime) / (1000 / 60), 2);
+      previousFrameTime = time;
+
       ctx.clearRect(0, 0, canvas.width, canvas.height);
-      if (isActive && Math.random() > 0.85) spawnParticle();
+      if (isActive && Math.random() < 1 - Math.pow(0.75, frameScale)) {
+        spawnParticle();
+      }
 
       for (let i = 0; i < particles.current.length; i++) {
         const p = particles.current[i];
-        p.x += p.vx;
-        p.y += p.vy;
-        p.opacity -= 0.004;
-        p.rotation += p.spin;
+        p.x += p.vx * frameScale;
+        p.y += p.vy * frameScale;
+        p.opacity -= 0.004 * frameScale;
+        p.rotation += p.spin * frameScale;
 
         if (p.opacity <= 0) {
           particles.current.splice(i, 1);
@@ -109,13 +118,13 @@ export default function MusicAura({
           ctx.restore();
         }
       }
-      requestAnimationFrame(render);
+      animationFrameId = requestAnimationFrame(render);
     };
 
-    const animId = requestAnimationFrame(render);
+    animationFrameId = requestAnimationFrame(render);
     return () => {
       window.removeEventListener('resize', handleResize);
-      cancelAnimationFrame(animId);
+      cancelAnimationFrame(animationFrameId);
     };
   }, [isActive, containerRef, color]);
 
