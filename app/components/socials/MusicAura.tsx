@@ -33,7 +33,7 @@ export default function MusicAura({
     if (!ctx) return;
 
     const img = new Image();
-    img.src = "/resources/Global/petals.png";
+    img.src = "/resources/Global/petals.webp";
     img.onload = () => { imageRef.current = img; };
 
     const handleResize = () => {

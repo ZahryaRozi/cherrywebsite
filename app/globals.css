@@ -23,7 +23,7 @@ body::before {
   position: fixed;
   inset: 0;
   z-index: -1;
-  background-image: linear-gradient(rgba(28, 27, 31, 0.9), rgba(28, 27, 31, 0.9)), url('/resources/Main/images/Background.png');
+  background-image: linear-gradient(rgba(28, 27, 31, 0.9), rgba(28, 27, 31, 0.9)), url('/resources/Main/images/Background.webp');
   background-size: cover;
   background-position: center;
   background-repeat: no-repeat;
@@ -195,4 +195,17 @@ input[type='range']::-moz-range-thumb {
 
 .animate-nowplaying-pulse {
   animation: nowPlayingPulse 3s ease-in-out infinite; 
+}
+
+@keyframes cardBeatGlow {
+  0%, 100% {
+    opacity: 0.2;
+  }
+  45% {
+    opacity: 0.5;
+  }
+}
+
+.animate-card-beat-glow {
+  animation: cardBeatGlow var(--beat-duration, 0.6s) ease-in-out infinite;
 }

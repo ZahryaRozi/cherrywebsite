@@ -27,7 +27,7 @@ export default function MouseTrail() {
 
     // This is crazy and I have no idea what I'm doing. But experimenting makes something good, ig.
     const img = new Image();
-    img.src = "/resources/Global/petals.png";
+    img.src = "/resources/Global/petals.webp";
     img.onload = () => { imageRef.current = img; };
 
     const handleResize = () => {

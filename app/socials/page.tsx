@@ -79,7 +79,7 @@ export default async function SocialsPage() {
       <section className="animate-reveal-down relative h-48 md:h-64 rounded-[2rem] md:rounded-[3rem] overflow-hidden border border-white/10 shadow-2xl flex items-center justify-center mt-4">
         <div className="absolute inset-0 bg-gradient-to-br from-primary/20 via-neutral-dark to-secondary/20" />
 
-        <div className="absolute inset-0 bg-[url('/resources/Main/images/hero-bg.jpeg')] bg-cover bg-center opacity-30 blur-sm" />
+        <div className="absolute inset-0 bg-[url('/resources/Main/images/hero-bg.webp')] bg-cover bg-center opacity-30 blur-sm" />
 
         <div className="relative z-10 text-center px-4">
           <h1 className="text-3xl md:text-5xl font-headline font-extrabold tracking-tighter text-white">

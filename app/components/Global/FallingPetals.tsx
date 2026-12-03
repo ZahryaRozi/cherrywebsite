@@ -6,7 +6,7 @@ const Petal = ({ src, size, left, top, delay, duration }: any) => (
   <img
     src={src}
     alt=""
-    className="fixed pointer-events-none z-[-1] opacity-30 animate-fall-drift" 
+    className="absolute opacity-30 animate-fall-drift" 
     style={{
       width: size,
       left: left,
@@ -20,11 +20,11 @@ const Petal = ({ src, size, left, top, delay, duration }: any) => (
 export default function FallingPetals() {
   const [petals, setPetals] = useState<any[]>([]);
   const petalImages = [
-    '/resources/Global/cherry-blossom.png',
-    '/resources/Global/petals.png',
-    '/resources/Global/sakura-festival.png',
-    '/resources/Global/sakura.png',
-    '/resources/Global/sakura-branch.png'
+    '/resources/Global/cherry-blossom.webp',
+    '/resources/Global/petals.webp',
+    '/resources/Global/sakura-festival.webp',
+    '/resources/Global/sakura.webp',
+    '/resources/Global/sakura-branch.webp'
   ];
 
   useEffect(() => {
@@ -41,7 +41,7 @@ export default function FallingPetals() {
   }, []);
 
   return (
-    <div className="fixed inset-0 overflow-hidden pointer-events-none z-[-1]">
+    <div className="fixed inset-0 overflow-hidden pointer-events-none z-0">
       {petals.map((p) => (
         <Petal key={p.id} {...p} />
       ))}

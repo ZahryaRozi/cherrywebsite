@@ -23,7 +23,7 @@ export default function AboutPage() {
         {/* Profile Image */}
         <div className="animate-reveal-right md:col-span-5 bg-surface-bright border border-white/10 rounded-[2.5rem] md:rounded-[3.5rem] overflow-hidden shadow-2xl">
           <img
-            src="/resources/AboutMe/ZahryaWave.png"
+            src="/resources/AboutMe/ZahryaWave.webp"
             alt="Zahrya Waving"
             className="w-full h-auto object-cover aspect-[4/3] md:aspect-auto hover:scale-105 transition-transform duration-700"
           />
@@ -119,7 +119,7 @@ export default function AboutPage() {
             <div className="w-28 md:w-1/2 shrink-0 group">
               <div className="rounded-2xl md:rounded-3xl overflow-hidden border border-white/10 shadow-2xl">
                 <img
-                  src="/resources/AboutMe/Sharari.jpg"
+                  src="/resources/AboutMe/Sharari.webp"
                   alt="Sharari"
                   className="w-full aspect-square object-cover group-hover:scale-110 transition-transform duration-1000"
                 />
@@ -202,8 +202,7 @@ export default function AboutPage() {
             <div className="w-28 md:w-1/2 shrink-0 group">
               <div className="rounded-2xl md:rounded-3xl overflow-hidden border border-white/10 shadow-2xl">
                 <img
-                  src="/resources/AboutMe/blueexorcists.jpg"
-                  alt="Blue Exorcist"
+                  src="/resources/AboutMe/blueexorcists.webp"
                   className="w-full aspect-[2/3] md:aspect-[3/4] object-cover group-hover:scale-110 transition-transform duration-1000"
                 />
               </div>

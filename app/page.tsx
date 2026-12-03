@@ -7,7 +7,7 @@ import { BLOG_POSTS } from "./data/posts";
 
 export default function Home() {
   const [isSidebarOpen, setIsSidebarOpen] = useState(false);
-  const pfpPath = "/resources/Main/images/zahryarozi.png";
+  const pfpPath = "/resources/Main/images/zahryarozi.webp";
 
   return (
     <div className="max-w-7xl mx-auto px-6 md:px-12 pb-20">
@@ -24,7 +24,7 @@ export default function Home() {
       <section className="animate-reveal-down relative overflow-hidden border border-white/10 rounded-[2rem] md:rounded-[3rem] p-8 md:p-16 mt-4 mb-12 flex flex-col md:flex-row items-center gap-12 min-h-[400px]">
         <div className="absolute inset-0 z-0">
           <img 
-            src="/resources/Main/images/hero-bg.jpeg" 
+            src="/resources/Main/images/hero-bg.webp" 
             alt="" 
             className="w-full h-full object-cover blur-md scale-105 brightness-[0.4]"
           />
@@ -62,7 +62,7 @@ export default function Home() {
         {/* Sidebar Overlay (Mobile) & Static Sidebar (Desktop) */}
         <aside className={`
           animate-reveal-right fixed inset-y-4 left-4 z-[55] w-[calc(100%-2rem)] max-w-[320px] bg-surface-bright/95 backdrop-blur-xl p-6 border border-white/10 rounded-[2rem] overflow-y-auto transition-transform duration-500 ease-in-out
-          lg:relative lg:inset-0 lg:translate-x-0 lg:w-full lg:max-w-none lg:bg-transparent lg:backdrop-blur-none lg:p-0 lg:border-none lg:overflow-visible lg:col-span-4 lg:order-1
+          lg:relative lg:inset-0 lg:w-full lg:max-w-none lg:bg-transparent lg:backdrop-blur-none lg:p-0 lg:border-none lg:overflow-visible lg:col-span-4 lg:order-1
           ${isSidebarOpen ? "translate-x-0 shadow-[20px_0_50px_rgba(0,0,0,0.5)]" : "-translate-x-[120%] lg:translate-x-0"}
         `}>
           <div className="lg:hidden mb-8 pt-4">
@@ -83,7 +83,7 @@ export default function Home() {
         {isSidebarOpen && (
           <div 
             onClick={() => setIsSidebarOpen(false)}
-            className="fixed inset-0 bg-black/60 backdrop-blur-sm z-[50] lg:hidden animate-fade-in"
+            className="fixed inset-0 bg-black/60 backdrop-blur-sm z-[50] lg:hidden"
           />
         )}
       </div>

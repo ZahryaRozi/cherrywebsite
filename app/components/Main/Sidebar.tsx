@@ -141,7 +141,6 @@ export default function Sidebar() {
   return (
     <div className="flex flex-col gap-6">
       <link href="https://fonts.googleapis.com/icon?family=Material+Icons" rel="stylesheet" />
-      <div className="flex flex-col gap-8 w-full"></div>
 
       <StatusSection />
 
@@ -224,21 +223,16 @@ export default function Sidebar() {
 
       {/* 2. Blinkies-ish */}
       <Card title="Themed - Blinkies">
-        <div className="space-y-6">
-          <div>
-            <div className="flex flex-wrap gap-2">
-              {["🌷͙֒≽^• ˕ • ྀི≼ She/Her ≽^• ˕ • ྀི≼🌷͙֒", "🐾 I <3 Cats 🐾","⚠️ FRICK 'AI' ART!!!! ⚠️", "🏳️‍⚧️ Trans 4 Life!! 🏳️‍⚧️", "🍦 I Love Icecream!! 🍦", "🌈 Nyan Nyan 🌈", "🥖 Teto Fan 🥖" , "🩷 Pink! Pink! .... I <3 Pink!! 🩷" , "😎 BE COOL 😎","🏳️‍🌈 I Support Gay Rights 🏳️‍🌈" ].map((g) => (
-                <span key={g} className="bg-white/5 border border-white/5 px-3 py-1 rounded-full text-[11px] text-zinc-300 font-body">{g}</span>
-              ))}
-            </div>
-          </div>
-    
+        <div className="flex flex-wrap gap-2">
+          {["🌷͙֒≽^• ˕ • ྀི≼ She/Her ≽^• ˕ • ྀི≼🌷͙֒", "🐾 I <3 Cats 🐾","⚠️ FRICK 'AI' ART!!!! ⚠️", "🏳️‍⚧️ Trans 4 Life!! 🏳️‍⚧️", "🍦 I Love Icecream!! 🍦", "🌈 Nyan Nyan 🌈", "🥖 Teto Fan 🥖" , "🩷 Pink! Pink! .... I <3 Pink!! 🩷" , "😎 BE COOL 😎","🏳️‍🌈 I Support Gay Rights 🏳️‍🌈" ].map((g) => (
+            <span key={g} className="bg-white/5 border border-white/5 px-3 py-1 rounded-full text-[11px] text-zinc-300 font-body">{g}</span>
+          ))}
         </div>
       </Card>
 
       {/* 4. Meme Image */}
       <div className="rounded-[2rem] overflow-hidden border border-white/10 shadow-lg">
-        <img src="/resources/Main/images/Sidebar/funnimeme1.png" alt="Funny Meme" className="w-full h-auto" />
+        <img src="/resources/Main/images/Sidebar/funnimeme1.webp" alt="Funny Meme" className="w-full h-auto" />
       </div>
 
       {/* 5. Music Taste */}
@@ -265,7 +259,7 @@ export default function Sidebar() {
 
       {/* 6. Teto Art */}
       <div className="bg-surface-bright border border-white/10 rounded-[2rem] shadow-lg overflow-hidden group">
-        <img src="/resources/Main/images/Sidebar/tetotetobaguette.jpg" alt="Art" className="w-full aspect-[4/3] object-cover group-hover:scale-105 transition-transform duration-700" />
+        <img src="/resources/Main/images/Sidebar/tetotetobaguette.webp" alt="Art" className="w-full aspect-[4/3] object-cover group-hover:scale-105 transition-transform duration-700" />
         <div className="px-6 py-5 border-t border-white/5">
           <p className="text-[10px] text-zinc-400 font-bold">Credits to <a href="https://www.pixiv.net/en/artworks/132288828" target="_blank" className="text-secondary hover:underline">Konfleis</a></p>
         </div>
@@ -281,7 +275,7 @@ export default function Sidebar() {
 
       {/* 8. Cat Healer */}
       <div className="rounded-[2rem] overflow-hidden border border-white/10 shadow-lg">
-        <img src="/resources/Main/images/Sidebar/kittycathealer.jpg" alt="Cat" className="w-full h-auto" />
+        <img src="/resources/Main/images/Sidebar/kittycathealer.webp" alt="Cat" className="w-full h-auto" />
       </div>
 
       {/* 9. Life Quotes */}
@@ -317,7 +311,7 @@ export default function Sidebar() {
 
       {/* 12. Other Funi Meme */}
       <div className="rounded-[2rem] overflow-hidden border border-white/10 shadow-lg">
-        <img src="/resources/Main/images/Sidebar/expensivebad.jpeg" alt="BadFoodButExpensive" className="w-full h-auto" />
+        <img src="/resources/Main/images/Sidebar/expensivebad.webp" alt="BadFoodButExpensive" className="w-full h-auto" />
       </div>
 
       {/* 13. Inspiring stuff */}
@@ -347,7 +341,7 @@ export default function Sidebar() {
 
       {/* 16 Yes, I used the AlarmOff teto subreddit for this. */}
       <div className="rounded-[2rem] overflow-hidden border border-white/10 shadow-lg">
-        <img src="/resources/Main/images/Sidebar/ITriedToUseTheLinkButRedditWouldntLetMe.png" alt="TetoImages" className="w-full h-auto" />
+        <img src="/resources/Main/images/Sidebar/ITriedToUseTheLinkButRedditWouldntLetMe.webp" alt="TetoImages" className="w-full h-auto" />
       </div>
 
       {/* 17. Salsa is such a vibe */}
@@ -368,7 +362,7 @@ export default function Sidebar() {
 
       {/* 19. My own KITTYYYYYY*/}
       <div className="rounded-[2rem] overflow-hidden border border-white/10 shadow-lg">
-        <img src="./resources/Main/images/Sidebar/EbonyImage.jpg" alt="TetoImages" className="w-full h-auto" />
+        <img src="./resources/Main/images/Sidebar/EbonyImage.webp" alt="TetoImages" className="w-full h-auto" />
       </div>
     </div>
   );
